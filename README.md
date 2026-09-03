@@ -71,7 +71,7 @@ clg_project/
 
 ## MongoDB Connection
 
-Connected to: `mongodb+srv://01fe24bcs100_db_user:GTcOg9spgjXB8pxT@cluster0.b25f1i5.mongodb.net/?appName=Cluster0`
+Connected to: `mongodb+srv://user:password@cluster0.b25f1i5.mongodb.net/?appName=Cluster0`
 
 Collections:
 - users
